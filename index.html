@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Student Task Tracker</h1>
+      <p>Organize your daily learning tasks.</p>
+    </header>
+
+    <section class="input-section">
+      <div class="input-group">
+        <input type="text" id="task-input" placeholder="Enter your task..." autocomplete="off">
+        <button id="add-btn">Add Task</button>
+      </div>
+    </section>
+
+    <section class="counter-section">
+      <div class="counter-card">
+        <span class="count-val" id="total-count">0</span>
+        <span class="count-label">Total Tasks</span>
+      </div>
+      <div class="counter-card completed">
+        <span class="count-val" id="completed-count">0</span>
+        <span class="count-label">Completed</span>
+      </div>
+      <div class="counter-card pending">
+        <span class="count-val" id="pending-count">0</span>
+        <span class="count-label">Pending</span>
+      </div>
+    </section>
+
+    <section class="list-section">
+      <ul id="task-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
